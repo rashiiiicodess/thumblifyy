@@ -23,6 +23,6 @@ This project showcases full-stack development, RESTful APIs, asynchronous proces
   <img width="45%" alt="image" src="https://github.com/user-attachments/assets/61c4ef52-79d7-43b9-99e3-a606d1122d38" />
   <img width="45%" alt="image" src="https://github.com/user-attachments/assets/f1d4a05a-eb21-4ea7-992b-7137dfacefe2" />
   <img width="45%" alt="image" src="https://github.com/user-attachments/assets/8d0cce52-3dd6-4a52-8a9a-4ff6da7b9e70" />
-  <img width="45%" alt="image" src="https://github.com/user-attachments/assets/cc2bf438-009e-4e6e-a7b4-9af0e2e1c9c0" />
+  <img width="45%" alt="image" src="https://github.com/user-attachments/assets/cc2bf438-009e-4e6e-a7b4-9af0e2e1c9c0" /> 
 
   
